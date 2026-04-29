@@ -112,11 +112,24 @@ img { display: block; max-width: 100%; }
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 20px;
-  transition: box-shadow .15s;
+  transition: box-shadow .15s, transform .15s, border-color .15s;
+  cursor: pointer;
+  user-select: none;
 }
 
 .work-type-card:hover {
-  box-shadow: var(--shadow);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.work-type-card.active {
+  border-color: var(--green-mid);
+  box-shadow: 0 0 0 3px rgba(64,145,108,0.15), 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.work-type-card:focus-visible {
+  outline: 2px solid var(--green-mid);
+  outline-offset: 2px;
 }
 
 .work-icon {
