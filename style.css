@@ -203,17 +203,21 @@ img { display: block; max-width: 100%; }
   cursor: pointer;
   transition: all .15s;
   font-family: inherit;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.06);
 }
 
 .filter-btn:hover {
   border-color: var(--green-mid);
   color: var(--green);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12), 0 1px 3px rgba(0,0,0,0.08);
+  transform: translateY(-1px);
 }
 
 .filter-btn.active {
   background: var(--green);
   color: #fff;
   border-color: var(--green);
+  box-shadow: 0 3px 8px rgba(45,106,79,0.35), 0 1px 3px rgba(45,106,79,0.2);
 }
 
 .filter-divider {
@@ -307,13 +311,18 @@ img { display: block; max-width: 100%; }
   font-weight: 600;
   cursor: pointer;
   font-family: inherit;
-  transition: background .15s;
+  transition: all .15s;
   display: inline-flex;
   align-items: center;
   gap: 8px;
+  box-shadow: 0 4px 12px rgba(45,106,79,0.35), 0 2px 4px rgba(45,106,79,0.2);
 }
 
-.btn-load-more:hover { background: var(--green-dark); }
+.btn-load-more:hover {
+  background: var(--green-dark);
+  box-shadow: 0 6px 18px rgba(45,106,79,0.4), 0 3px 6px rgba(45,106,79,0.25);
+  transform: translateY(-1px);
+}
 
 /* ── FOOTER ───────────────────────────────────────── */
 .footer {
@@ -475,10 +484,15 @@ img { display: block; max-width: 100%; }
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform .15s, background .15s;
+  transition: transform .15s, background .15s, box-shadow .15s;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4), 0 2px 6px rgba(0,0,0,0.3);
 }
 
-.play-btn:hover { transform: scale(1.05); background: var(--green); }
+.play-btn:hover {
+  transform: scale(1.05);
+  background: var(--green);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5), 0 3px 8px rgba(0,0,0,0.35);
+}
 
 .play-btn svg { width: 24px; height: 24px; color: #fff; margin-left: 3px; }
 
